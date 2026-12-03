@@ -1,234 +1,233 @@
 #,Date,Away Team,Away Goals,Home Team,Home Goals,Status,Game Centre
-1,2026-09-18,Saint John,4.0,Newfoundland,2.0,Final,https://chl.ca/lhjmq/en/gamecentre/32940/
-2,2026-09-18,Halifax,5.0,Cape Breton,4.0,Final SO,https://chl.ca/lhjmq/en/gamecentre/32715/
-3,2026-09-18,Moncton,4.0,Charlottetown,3.0,Final,https://chl.ca/lhjmq/en/gamecentre/32747/
-6,2026-09-18,Shawinigan,5.0,Chicoutimi,2.0,Final,https://chl.ca/lhjmq/en/gamecentre/32779/
-4,2026-09-18,Rimouski,4.0,Baie-Comeau,2.0,Final,https://chl.ca/lhjmq/en/gamecentre/32651/
-8,2026-09-18,Val-d'Or,4.0,Victoriaville,3.0,Final,https://chl.ca/lhjmq/en/gamecentre/33199/
-5,2026-09-18,Rouyn-Noranda,3.0,Blainville-Boisbriand,2.0,Final,https://chl.ca/lhjmq/en/gamecentre/32683/
-7,2026-09-18,Québec,1.0,Sherbrooke,4.0,Final,https://chl.ca/lhjmq/en/gamecentre/33134/
-9,2026-09-19,Rimouski,5.0,Baie-Comeau,2.0,Final,https://chl.ca/lhjmq/en/gamecentre/32652/
-11,2026-09-19,Rouyn-Noranda,2.0,Gatineau,4.0,Final,https://chl.ca/lhjmq/en/gamecentre/32843/
-10,2026-09-19,Val-d'Or,6.0,Blainville-Boisbriand,3.0,Final,https://chl.ca/lhjmq/en/gamecentre/32684/
-12,2026-09-19,Drummondville,4.0,Sherbrooke,5.0,Final,https://chl.ca/lhjmq/en/gamecentre/33135/
-13,2026-09-19,Saint John,2.0,Newfoundland,4.0,Final,https://chl.ca/lhjmq/en/gamecentre/32941/
-14,2026-09-19,Moncton,6.0,Halifax,5.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/32875/
-15,2026-09-20,Charlottetown,4.0,Cape Breton,3.0,Final SO,https://chl.ca/lhjmq/en/gamecentre/32716/
-16,2026-09-20,Shawinigan,1.0,Gatineau,5.0,Final,https://chl.ca/lhjmq/en/gamecentre/32844/
-17,2026-09-20,Québec,5.0,Chicoutimi,2.0,Final,https://chl.ca/lhjmq/en/gamecentre/32780/
-18,2026-09-20,Drummondville,7.0,Victoriaville,8.0,Final,https://chl.ca/lhjmq/en/gamecentre/33200/
-19,2026-09-25,Halifax,4.0,Newfoundland,3.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/32942/
-20,2026-09-25,Cape Breton,1.0,Charlottetown,4.0,Final,https://chl.ca/lhjmq/en/gamecentre/32748/
-21,2026-09-25,Moncton,4.0,Saint John,3.0,Final SO,https://chl.ca/lhjmq/en/gamecentre/33070/
-24,2026-09-25,Shawinigan,3.0,Québec,7.0,Final,https://chl.ca/lhjmq/en/gamecentre/32974/
-22,2026-09-25,Chicoutimi,5.0,Baie-Comeau,3.0,Final,https://chl.ca/lhjmq/en/gamecentre/32653/
-25,2026-09-25,Drummondville,0.0,Rouyn-Noranda,6.0,Final,https://chl.ca/lhjmq/en/gamecentre/33038/
-23,2026-09-25,Blainville-Boisbriand,3.0,Gatineau,2.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/32845/
-26,2026-09-25,Sherbrooke,7.0,Victoriaville,1.0,Final,https://chl.ca/lhjmq/en/gamecentre/33201/
-27,2026-09-26,Cape Breton,5.0,Saint John,4.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/33071/
-29,2026-09-26,Shawinigan,2.0,Rimouski,13.0,Final,https://chl.ca/lhjmq/en/gamecentre/33006/
-30,2026-09-26,Drummondville,1.0,Val-d'Or,5.0,Final,https://chl.ca/lhjmq/en/gamecentre/33167/
-28,2026-09-26,Sherbrooke,2.0,Blainville-Boisbriand,3.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/32685/
-31,2026-09-26,Halifax,0.0,Newfoundland,6.0,Final,https://chl.ca/lhjmq/en/gamecentre/32943/
-32,2026-09-26,Charlottetown,3.0,Moncton,4.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/32908/
-33,2026-09-27,Rimouski,4.0,Québec,5.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/32975/
-34,2026-09-27,Baie-Comeau,0.0,Chicoutimi,6.0,Final,https://chl.ca/lhjmq/en/gamecentre/32781/
-35,2026-09-27,Val-d'Or,1.0,Rouyn-Noranda,2.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/33039/
-36,2026-09-27,Gatineau,5.0,Victoriaville,7.0,Final,https://chl.ca/lhjmq/en/gamecentre/33202/
-37,2026-09-30,Charlottetown,5.0,Victoriaville,6.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/33203/
-38,2026-10-01,Charlottetown,5.0,Chicoutimi,4.0,Final,https://chl.ca/lhjmq/en/gamecentre/32782/
-39,2026-10-01,Shawinigan,2.0,Gatineau,3.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/32846/
-40,2026-10-01,Rimouski,4.0,Sherbrooke,5.0,Final,https://chl.ca/lhjmq/en/gamecentre/33136/
-42,2026-10-02,Halifax,3.0,Moncton,4.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/32909/
-41,2026-10-02,Saint John,4.0,Cape Breton,3.0,Final SO,https://chl.ca/lhjmq/en/gamecentre/32717/
-43,2026-10-02,Charlottetown,6.0,Baie-Comeau,3.0,Final,https://chl.ca/lhjmq/en/gamecentre/32654/
-44,2026-10-02,Québec,4.0,Blainville-Boisbriand,3.0,Final,https://chl.ca/lhjmq/en/gamecentre/32686/
-45,2026-10-02,Rimouski,4.0,Sherbrooke,3.0,Final,https://chl.ca/lhjmq/en/gamecentre/33137/
-46,2026-10-03,Victoriaville,5.0,Baie-Comeau,2.0,Final,https://chl.ca/lhjmq/en/gamecentre/32655/
-48,2026-10-03,Gatineau,2.0,Val-d'Or,3.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/33168/
-47,2026-10-03,Drummondville,3.0,Blainville-Boisbriand,2.0,Final,https://chl.ca/lhjmq/en/gamecentre/32687/
-49,2026-10-03,Rouyn-Noranda,2.0,Newfoundland,3.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/32944/
-50,2026-10-04,Rouyn-Noranda,2.0,Newfoundland,3.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/32945/
-51,2026-10-04,Moncton,2.0,Cape Breton,4.0,Final,https://chl.ca/lhjmq/en/gamecentre/32718/
-52,2026-10-04,Halifax,3.0,Saint John,4.0,Final OT,https://chl.ca/lhjmq/en/gamecentre/33072/
-54,2026-10-04,Charlottetown,5.0,Rimouski,8.0,Final,https://chl.ca/lhjmq/en/gamecentre/33007/
-55,2026-10-04,Gatineau,5.0,Val-d'Or,4.0,Final,https://chl.ca/lhjmq/en/gamecentre/33169/
-53,2026-10-04,Blainville-Boisbriand,0.0,Québec,7.0,Final,https://chl.ca/lhjmq/en/gamecentre/32976/
-56,2026-10-04,Victoriaville,3.0,Chicoutimi,2.0,Final,https://chl.ca/lhjmq/en/gamecentre/32783/
-58,2026-10-07,Shawinigan,,Victoriaville,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33204/
-57,2026-10-07,Newfoundland,,Blainville-Boisbriand,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32688/
-60,2026-10-08,Drummondville,,Moncton,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32910/
-59,2026-10-08,Rouyn-Noranda,,Halifax,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32876/
-61,2026-10-09,Drummondville,,Charlottetown,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32749/
-62,2026-10-09,Rouyn-Noranda,,Saint John,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/33073/
-63,2026-10-09,Cape Breton,,Chicoutimi,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32784/
-65,2026-10-09,Newfoundland,,Rimouski,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33008/
-64,2026-10-09,Baie-Comeau,,Gatineau,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32847/
-66,2026-10-09,Blainville-Boisbriand,,Val-d'Or,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33170/
-67,2026-10-10,Charlottetown,,Saint John,,4:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/33074/
-68,2026-10-10,Cape Breton,,Québec,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32977/
-69,2026-10-10,Newfoundland,,Rimouski,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33009/
-70,2026-10-10,Baie-Comeau,,Sherbrooke,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33138/
-72,2026-10-10,Rouyn-Noranda,,Moncton,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32911/
-71,2026-10-10,Drummondville,,Halifax,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32877/
-74,2026-10-11,Chicoutimi,,Québec,,3:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32978/
-73,2026-10-11,Val-d'Or,,Gatineau,,3:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32848/
-75,2026-10-12,Rouyn-Noranda,,Charlottetown,,2:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32750/
-79,2026-10-12,Drummondville,,Saint John,,3:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/33075/
-77,2026-10-12,Chicoutimi,,Gatineau,,2:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32849/
-76,2026-10-12,Victoriaville,,Blainville-Boisbriand,,2:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32689/
-78,2026-10-12,Cape Breton,,Sherbrooke,,2:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33139/
-80,2026-10-12,Newfoundland,,Shawinigan,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33102/
-81,2026-10-14,Val-d'Or,,Charlottetown,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32751/
-82,2026-10-15,Newfoundland,,Baie-Comeau,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32656/
-84,2026-10-16,Shawinigan,,Moncton,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32912/
-83,2026-10-16,Val-d'Or,,Halifax,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32878/
-87,2026-10-16,Gatineau,,Québec,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32979/
-85,2026-10-16,Newfoundland,,Baie-Comeau,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32657/
-88,2026-10-16,Blainville-Boisbriand,,Rouyn-Noranda,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33040/
-86,2026-10-16,Victoriaville,,Drummondville,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32811/
-89,2026-10-17,Cape Breton,,Saint John,,4:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/33076/
-90,2026-10-17,Sherbrooke,,Chicoutimi,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32785/
-91,2026-10-17,Gatineau,,Rimouski,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33010/
-92,2026-10-17,Blainville-Boisbriand,,Rouyn-Noranda,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33041/
-94,2026-10-17,Val-d'Or,,Moncton,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32913/
-93,2026-10-17,Shawinigan,,Charlottetown,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32752/
-95,2026-10-18,Shawinigan,,Halifax,,3:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32879/
-96,2026-10-18,Val-d'Or,,Saint John,,3:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/33077/
-97,2026-10-18,Chicoutimi,,Rimouski,,3:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33011/
-98,2026-10-18,Sherbrooke,,Baie-Comeau,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32658/
-99,2026-10-18,Newfoundland,,Drummondville,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32812/
-100,2026-10-18,Québec,,Victoriaville,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33205/
-101,2026-10-22,Sherbrooke,,Victoriaville,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33206/
-102,2026-10-23,Cape Breton,,Halifax,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32880/
-104,2026-10-23,Baie-Comeau,,Chicoutimi,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32786/
-106,2026-10-23,Québec,,Rouyn-Noranda,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33042/
-105,2026-10-23,Saint John,,Gatineau,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32850/
-103,2026-10-23,Rimouski,,Blainville-Boisbriand,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32690/
-107,2026-10-23,Moncton,,Sherbrooke,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33140/
-110,2026-10-24,Rimouski,,Shawinigan,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33103/
-109,2026-10-24,Moncton,,Drummondville,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32813/
-111,2026-10-24,Québec,,Val-d'Or,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33171/
-108,2026-10-24,Saint John,,Blainville-Boisbriand,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32691/
-112,2026-10-24,Victoriaville,,Newfoundland,,7:00 pm NDT,https://chl.ca/lhjmq/en/gamecentre/32946/
-113,2026-10-24,Charlottetown,,Halifax,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32881/
-114,2026-10-25,Victoriaville,,Newfoundland,,3:00 pm NDT,https://chl.ca/lhjmq/en/gamecentre/32947/
-115,2026-10-25,Charlottetown,,Cape Breton,,3:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32719/
-116,2026-10-25,Blainville-Boisbriand,,Gatineau,,3:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32851/
-117,2026-10-25,Québec,,Val-d'Or,,3:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33172/
-118,2026-10-25,Chicoutimi,,Baie-Comeau,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32659/
-120,2026-10-25,Moncton,,Shawinigan,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33104/
-119,2026-10-25,Saint John,,Drummondville,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32814/
-121,2026-10-29,Halifax,,Gatineau,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32852/
-122,2026-10-30,Charlottetown,,Newfoundland,,7:00 pm NDT,https://chl.ca/lhjmq/en/gamecentre/32948/
-123,2026-10-30,Cape Breton,,Moncton,,7:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/32914/
-125,2026-10-30,Drummondville,,Rimouski,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33012/
-127,2026-10-30,Shawinigan,,Val-d'Or,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33173/
-124,2026-10-30,Gatineau,,Blainville-Boisbriand,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32692/
-126,2026-10-30,Chicoutimi,,Sherbrooke,,7:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33141/
-131,2026-10-31,Charlottetown,,Newfoundland,,3:00 pm NDT,https://chl.ca/lhjmq/en/gamecentre/32949/
-129,2026-10-31,Baie-Comeau,,Québec,,2:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32980/
-130,2026-10-31,Shawinigan,,Rouyn-Noranda,,2:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33043/
-128,2026-10-31,Chicoutimi,,Blainville-Boisbriand,,2:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/32693/
-132,2026-10-31,Moncton,,Saint John,,4:00 pm ADT,https://chl.ca/lhjmq/en/gamecentre/33078/
-133,2026-10-31,Halifax,,Victoriaville,,4:00 pm EDT,https://chl.ca/lhjmq/en/gamecentre/33207/
-136,2026-11-01,Saint John,,Cape Breton,,3:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32720/
-134,2026-11-01,Val-d'Or,,North Bay - OHL,,2:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32972/
-135,2026-11-01,Rouyn-Noranda,,Sudbury - OHL,,2:05 pm EST,https://chl.ca/lhjmq/en/gamecentre/33166/
-137,2026-11-01,Baie-Comeau,,Québec,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32981/
-138,2026-11-01,Halifax,,Sherbrooke,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33142/
-139,2026-11-01,Gatineau,,Drummondville,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32815/
-140,2026-11-01,Rimouski,,Victoriaville,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33208/
-141,2026-11-05,Moncton,,Newfoundland,,7:00 pm NST,https://chl.ca/lhjmq/en/gamecentre/32950/
-143,2026-11-05,Gatineau,,Rouyn-Noranda,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33044/
-142,2026-11-05,Rimouski,,Drummondville,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32816/
-144,2026-11-06,Moncton,,Newfoundland,,7:00 pm NST,https://chl.ca/lhjmq/en/gamecentre/32951/
-145,2026-11-06,Cape Breton,,Halifax,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32882/
-147,2026-11-06,Rimouski,,Québec,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32982/
-146,2026-11-06,Blainville-Boisbriand,,Chicoutimi,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32787/
-148,2026-11-06,Gatineau,,Rouyn-Noranda,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33045/
-149,2026-11-06,Shawinigan,,Sherbrooke,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33143/
-151,2026-11-07,Drummondville,,Chicoutimi,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32788/
-150,2026-11-07,Blainville-Boisbriand,,Baie-Comeau,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32660/
-152,2026-11-07,Victoriaville,,Val-d'Or,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33174/
-154,2026-11-07,Saint John,,Halifax,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32883/
-153,2026-11-07,Cape Breton,,Charlottetown,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32753/
-155,2026-11-08,Saint John,,Charlottetown,,3:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32754/
-156,2026-11-08,Cape Breton,,Moncton,,4:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32915/
-157,2026-11-08,Québec,,Rimouski,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33013/
-158,2026-11-08,Gatineau,,Val-d'Or,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33175/
-159,2026-11-08,Drummondville,,Baie-Comeau,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32661/
-160,2026-11-08,Victoriaville,,Rouyn-Noranda,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33046/
-161,2026-11-08,Sherbrooke,,Shawinigan,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33105/
-162,2026-11-11,Québec,,Moncton,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32916/
-163,2026-11-12,Québec,,Saint John,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/33079/
-165,2026-11-12,Drummondville,,Shawinigan,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33106/
-164,2026-11-12,Baie-Comeau,,Blainville-Boisbriand,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32694/
-168,2026-11-13,Saint John,,Moncton,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32917/
-166,2026-11-13,Newfoundland,,Cape Breton,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32721/
-167,2026-11-13,Rimouski,,Charlottetown,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32755/
-169,2026-11-13,Shawinigan,,Drummondville,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32817/
-170,2026-11-13,Rouyn-Noranda,,Val-d'Or,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33176/
-171,2026-11-13,Baie-Comeau,,Victoriaville,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33209/
-172,2026-11-14,Chicoutimi,,Gatineau,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32853/
-173,2026-11-14,Sherbrooke,,Val-d'Or,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33177/
-174,2026-11-14,Blainville-Boisbriand,,Victoriaville,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33210/
-177,2026-11-14,Rimouski,,Moncton,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32918/
-175,2026-11-14,Newfoundland,,Cape Breton,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32722/
-176,2026-11-14,Québec,,Halifax,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32884/
-179,2026-11-15,Newfoundland,,Halifax,,3:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32885/
-178,2026-11-15,Québec,,Charlottetown,,3:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32756/
-180,2026-11-15,Rimouski,,Saint John,,3:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/33080/
-181,2026-11-15,Baie-Comeau,,Blainville-Boisbriand,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32695/
-183,2026-11-15,Sherbrooke,,Rouyn-Noranda,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33047/
-184,2026-11-15,Gatineau,,Shawinigan,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33107/
-182,2026-11-15,Chicoutimi,,Drummondville,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32818/
-185,2026-11-18,Cape Breton,,Victoriaville,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33211/
-186,2026-11-19,Newfoundland,,Charlottetown,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32757/
-187,2026-11-19,Rouyn-Noranda,,Baie-Comeau,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32662/
-188,2026-11-19,Val-d'Or,,Sherbrooke,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33144/
-190,2026-11-20,Saint John,,Moncton,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32919/
-189,2026-11-20,Newfoundland,,Charlottetown,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32758/
-195,2026-11-20,Cape Breton,,Québec,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32983/
-191,2026-11-20,Rouyn-Noranda,,Baie-Comeau,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32663/
-196,2026-11-20,Victoriaville,,Rimouski,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33014/
-194,2026-11-20,Ottawa - OHL,,Gatineau,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32854/
-197,2026-11-20,Sherbrooke,,Shawinigan,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33108/
-193,2026-11-20,Val-d'Or,,Drummondville,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32819/
-192,2026-11-20,Halifax,,Blainville-Boisbriand,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32696/
-198,2026-11-21,Moncton,,Saint John,,4:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/33081/
-199,2026-11-21,Cape Breton,,Chicoutimi,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32789/
-200,2026-11-21,Halifax,,Shawinigan,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33109/
-201,2026-11-22,Blainville-Boisbriand,,Kingston - OHL,,2:05 pm EST,https://chl.ca/lhjmq/en/gamecentre/32907/
-202,2026-11-22,Newfoundland,,Moncton,,4:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32920/
-204,2026-11-22,Québec,,Rimouski,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33015/
-203,2026-11-22,Gatineau,,Ottawa - OHL,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32973/
-205,2026-11-22,Victoriaville,,Sherbrooke,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33145/
-206,2026-11-22,Rouyn-Noranda,,Chicoutimi,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32790/
-207,2026-11-22,Halifax,,Drummondville,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32820/
-208,2026-11-25,Shawinigan,,Drummondville,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32821/
-209,2026-11-25,Charlottetown,,Sherbrooke,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33146/
-210,2026-11-26,Chicoutimi,,Newfoundland,,7:00 pm NST,https://chl.ca/lhjmq/en/gamecentre/32952/
-211,2026-11-26,Blainville-Boisbriand,,Cape Breton,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32723/
-212,2026-11-26,Charlottetown,,Gatineau,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32855/
-213,2026-11-26,Saint John,,Val-d'Or,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33178/
-214,2026-11-27,Chicoutimi,,Newfoundland,,7:00 pm NST,https://chl.ca/lhjmq/en/gamecentre/32953/
-215,2026-11-27,Blainville-Boisbriand,,Cape Breton,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32724/
-216,2026-11-27,Moncton,,Halifax,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32886/
-218,2026-11-27,Drummondville,,Québec,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32984/
-219,2026-11-27,Sherbrooke,,Rimouski,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33016/
-220,2026-11-27,Saint John,,Rouyn-Noranda,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33048/
-217,2026-11-27,Victoriaville,,Gatineau,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32856/
-221,2026-11-27,Baie-Comeau,,Shawinigan,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33110/
-222,2026-11-28,Sherbrooke,,Rimouski,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33017/
-223,2026-11-28,Baie-Comeau,,Shawinigan,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33111/
-224,2026-11-28,Charlottetown,,Val-d'Or,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33179/
-225,2026-11-29,Blainville-Boisbriand,,Halifax,,2:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32887/
-226,2026-11-29,Moncton,,Cape Breton,,3:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32725/
-228,2026-11-29,Chicoutimi,,Québec,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32985/
-227,2026-11-29,Drummondville,,Gatineau,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32857/
-229,2026-11-29,Charlottetown,,Rouyn-Noranda,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33049/
-230,2026-11-29,Saint John,,Victoriaville,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33212/
+1,2026-09-18,Saint John,4,Newfoundland,2,Final,https://chl.ca/lhjmq/en/gamecentre/32940/
+2,2026-09-18,Halifax,5,Cape Breton,4,Final SO,https://chl.ca/lhjmq/en/gamecentre/32715/
+3,2026-09-18,Moncton,4,Charlottetown,3,Final,https://chl.ca/lhjmq/en/gamecentre/32747/
+6,2026-09-18,Shawinigan,5,Chicoutimi,2,Final,https://chl.ca/lhjmq/en/gamecentre/32779/
+4,2026-09-18,Rimouski,4,Baie-Comeau,2,Final,https://chl.ca/lhjmq/en/gamecentre/32651/
+8,2026-09-18,Val-d'Or,4,Victoriaville,3,Final,https://chl.ca/lhjmq/en/gamecentre/33199/
+5,2026-09-18,Rouyn-Noranda,3,Blainville-Boisbriand,2,Final,https://chl.ca/lhjmq/en/gamecentre/32683/
+7,2026-09-18,Québec,1,Sherbrooke,4,Final,https://chl.ca/lhjmq/en/gamecentre/33134/
+9,2026-09-19,Rimouski,5,Baie-Comeau,2,Final,https://chl.ca/lhjmq/en/gamecentre/32652/
+11,2026-09-19,Rouyn-Noranda,2,Gatineau,4,Final,https://chl.ca/lhjmq/en/gamecentre/32843/
+10,2026-09-19,Val-d'Or,6,Blainville-Boisbriand,3,Final,https://chl.ca/lhjmq/en/gamecentre/32684/
+12,2026-09-19,Drummondville,4,Sherbrooke,5,Final,https://chl.ca/lhjmq/en/gamecentre/33135/
+13,2026-09-19,Saint John,2,Newfoundland,4,Final,https://chl.ca/lhjmq/en/gamecentre/32941/
+14,2026-09-19,Moncton,6,Halifax,5,Final OT,https://chl.ca/lhjmq/en/gamecentre/32875/
+15,2026-09-20,Charlottetown,4,Cape Breton,3,Final SO,https://chl.ca/lhjmq/en/gamecentre/32716/
+16,2026-09-20,Shawinigan,1,Gatineau,5,Final,https://chl.ca/lhjmq/en/gamecentre/32844/
+17,2026-09-20,Québec,5,Chicoutimi,2,Final,https://chl.ca/lhjmq/en/gamecentre/32780/
+18,2026-09-20,Drummondville,7,Victoriaville,8,Final,https://chl.ca/lhjmq/en/gamecentre/33200/
+19,2026-09-25,Halifax,4,Newfoundland,3,Final OT,https://chl.ca/lhjmq/en/gamecentre/32942/
+20,2026-09-25,Cape Breton,1,Charlottetown,4,Final,https://chl.ca/lhjmq/en/gamecentre/32748/
+21,2026-09-25,Moncton,4,Saint John,3,Final SO,https://chl.ca/lhjmq/en/gamecentre/33070/
+24,2026-09-25,Shawinigan,3,Québec,7,Final,https://chl.ca/lhjmq/en/gamecentre/32974/
+22,2026-09-25,Chicoutimi,5,Baie-Comeau,3,Final,https://chl.ca/lhjmq/en/gamecentre/32653/
+25,2026-09-25,Drummondville,0,Rouyn-Noranda,6,Final,https://chl.ca/lhjmq/en/gamecentre/33038/
+23,2026-09-25,Blainville-Boisbriand,3,Gatineau,2,Final OT,https://chl.ca/lhjmq/en/gamecentre/32845/
+26,2026-09-25,Sherbrooke,7,Victoriaville,1,Final,https://chl.ca/lhjmq/en/gamecentre/33201/
+27,2026-09-26,Cape Breton,5,Saint John,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/33071/
+29,2026-09-26,Shawinigan,2,Rimouski,13,Final,https://chl.ca/lhjmq/en/gamecentre/33006/
+30,2026-09-26,Drummondville,1,Val-d'Or,5,Final,https://chl.ca/lhjmq/en/gamecentre/33167/
+28,2026-09-26,Sherbrooke,2,Blainville-Boisbriand,3,Final OT,https://chl.ca/lhjmq/en/gamecentre/32685/
+31,2026-09-26,Halifax,0,Newfoundland,6,Final,https://chl.ca/lhjmq/en/gamecentre/32943/
+32,2026-09-26,Charlottetown,3,Moncton,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/32908/
+33,2026-09-27,Rimouski,4,Québec,5,Final OT,https://chl.ca/lhjmq/en/gamecentre/32975/
+34,2026-09-27,Baie-Comeau,0,Chicoutimi,6,Final,https://chl.ca/lhjmq/en/gamecentre/32781/
+35,2026-09-27,Val-d'Or,1,Rouyn-Noranda,2,Final OT,https://chl.ca/lhjmq/en/gamecentre/33039/
+36,2026-09-27,Gatineau,5,Victoriaville,7,Final,https://chl.ca/lhjmq/en/gamecentre/33202/
+37,2026-09-30,Charlottetown,5,Victoriaville,6,Final OT,https://chl.ca/lhjmq/en/gamecentre/33203/
+38,2026-10-01,Charlottetown,5,Chicoutimi,4,Final,https://chl.ca/lhjmq/en/gamecentre/32782/
+39,2026-10-01,Shawinigan,2,Gatineau,3,Final OT,https://chl.ca/lhjmq/en/gamecentre/32846/
+40,2026-10-01,Rimouski,4,Sherbrooke,5,Final,https://chl.ca/lhjmq/en/gamecentre/33136/
+42,2026-10-02,Halifax,3,Moncton,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/32909/
+41,2026-10-02,Saint John,4,Cape Breton,3,Final SO,https://chl.ca/lhjmq/en/gamecentre/32717/
+43,2026-10-02,Charlottetown,6,Baie-Comeau,3,Final,https://chl.ca/lhjmq/en/gamecentre/32654/
+44,2026-10-02,Québec,4,Blainville-Boisbriand,3,Final,https://chl.ca/lhjmq/en/gamecentre/32686/
+45,2026-10-02,Rimouski,4,Sherbrooke,3,Final,https://chl.ca/lhjmq/en/gamecentre/33137/
+46,2026-10-03,Victoriaville,5,Baie-Comeau,2,Final,https://chl.ca/lhjmq/en/gamecentre/32655/
+48,2026-10-03,Gatineau,2,Val-d'Or,3,Final OT,https://chl.ca/lhjmq/en/gamecentre/33168/
+47,2026-10-03,Drummondville,3,Blainville-Boisbriand,2,Final,https://chl.ca/lhjmq/en/gamecentre/32687/
+49,2026-10-03,Rouyn-Noranda,2,Newfoundland,3,Final OT,https://chl.ca/lhjmq/en/gamecentre/32944/
+50,2026-10-04,Rouyn-Noranda,2,Newfoundland,3,Final OT,https://chl.ca/lhjmq/en/gamecentre/32945/
+51,2026-10-04,Moncton,2,Cape Breton,4,Final,https://chl.ca/lhjmq/en/gamecentre/32718/
+52,2026-10-04,Halifax,3,Saint John,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/33072/
+54,2026-10-04,Charlottetown,5,Rimouski,8,Final,https://chl.ca/lhjmq/en/gamecentre/33007/
+55,2026-10-04,Gatineau,5,Val-d'Or,4,Final,https://chl.ca/lhjmq/en/gamecentre/33169/
+53,2026-10-04,Blainville-Boisbriand,0,Québec,7,Final,https://chl.ca/lhjmq/en/gamecentre/32976/
+56,2026-10-04,Victoriaville,3,Chicoutimi,2,Final,https://chl.ca/lhjmq/en/gamecentre/32783/
+58,2026-10-07,Shawinigan,3,Victoriaville,5,Final,https://chl.ca/lhjmq/en/gamecentre/33204/
+57,2026-10-07,Newfoundland,6,Blainville-Boisbriand,3,Final,https://chl.ca/lhjmq/en/gamecentre/32688/
+60,2026-10-08,Drummondville,4,Moncton,3,Final,https://chl.ca/lhjmq/en/gamecentre/32910/
+59,2026-10-08,Rouyn-Noranda,2,Halifax,6,Final,https://chl.ca/lhjmq/en/gamecentre/32876/
+61,2026-10-09,Drummondville,1,Charlottetown,5,Final,https://chl.ca/lhjmq/en/gamecentre/32749/
+62,2026-10-09,Rouyn-Noranda,3,Saint John,6,Final,https://chl.ca/lhjmq/en/gamecentre/33073/
+63,2026-10-09,Cape Breton,2,Chicoutimi,4,Final,https://chl.ca/lhjmq/en/gamecentre/32784/
+65,2026-10-09,Newfoundland,4,Rimouski,3,Final,https://chl.ca/lhjmq/en/gamecentre/33008/
+64,2026-10-09,Baie-Comeau,3,Gatineau,4,Final SO,https://chl.ca/lhjmq/en/gamecentre/32847/
+66,2026-10-09,Blainville-Boisbriand,1,Val-d'Or,4,Final,https://chl.ca/lhjmq/en/gamecentre/33170/
+67,2026-10-10,Charlottetown,3,Saint John,4,Final,https://chl.ca/lhjmq/en/gamecentre/33074/
+68,2026-10-10,Cape Breton,2,Québec,4,Final,https://chl.ca/lhjmq/en/gamecentre/32977/
+69,2026-10-10,Newfoundland,1,Rimouski,6,Final,https://chl.ca/lhjmq/en/gamecentre/33009/
+70,2026-10-10,Baie-Comeau,1,Sherbrooke,6,Final,https://chl.ca/lhjmq/en/gamecentre/33138/
+72,2026-10-10,Rouyn-Noranda,2,Moncton,1,Final,https://chl.ca/lhjmq/en/gamecentre/32911/
+71,2026-10-10,Drummondville,1,Halifax,2,Final SO,https://chl.ca/lhjmq/en/gamecentre/32877/
+74,2026-10-11,Chicoutimi,6,Québec,7,Final,https://chl.ca/lhjmq/en/gamecentre/32978/
+73,2026-10-11,Val-d'Or,6,Gatineau,3,Final,https://chl.ca/lhjmq/en/gamecentre/32848/
+75,2026-10-12,Rouyn-Noranda,5,Charlottetown,3,Final,https://chl.ca/lhjmq/en/gamecentre/32750/
+79,2026-10-12,Drummondville,3,Saint John,4,Final SO,https://chl.ca/lhjmq/en/gamecentre/33075/
+77,2026-10-12,Chicoutimi,3,Gatineau,2,Final,https://chl.ca/lhjmq/en/gamecentre/32849/
+76,2026-10-12,Victoriaville,2,Blainville-Boisbriand,6,Final,https://chl.ca/lhjmq/en/gamecentre/32689/
+78,2026-10-12,Cape Breton,3,Sherbrooke,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/33139/
+80,2026-10-12,Newfoundland,4,Shawinigan,7,Final,https://chl.ca/lhjmq/en/gamecentre/33102/
+81,2026-10-14,Val-d'Or,10,Charlottetown,0,Final,https://chl.ca/lhjmq/en/gamecentre/32751/
+82,2026-10-15,Newfoundland,2,Baie-Comeau,0,Final,https://chl.ca/lhjmq/en/gamecentre/32656/
+84,2026-10-16,Shawinigan,4,Moncton,6,Final,https://chl.ca/lhjmq/en/gamecentre/32912/
+83,2026-10-16,Val-d'Or,4,Halifax,3,Final SO,https://chl.ca/lhjmq/en/gamecentre/32878/
+87,2026-10-16,Gatineau,2,Québec,0,Final,https://chl.ca/lhjmq/en/gamecentre/32979/
+85,2026-10-16,Newfoundland,5,Baie-Comeau,2,Final,https://chl.ca/lhjmq/en/gamecentre/32657/
+88,2026-10-16,Blainville-Boisbriand,6,Rouyn-Noranda,3,Final,https://chl.ca/lhjmq/en/gamecentre/33040/
+86,2026-10-16,Victoriaville,2,Drummondville,3,Final SO,https://chl.ca/lhjmq/en/gamecentre/32811/
+89,2026-10-17,Cape Breton,4,Saint John,1,Final,https://chl.ca/lhjmq/en/gamecentre/33076/
+90,2026-10-17,Sherbrooke,5,Chicoutimi,3,Final,https://chl.ca/lhjmq/en/gamecentre/32785/
+91,2026-10-17,Gatineau,3,Rimouski,4,Final SO,https://chl.ca/lhjmq/en/gamecentre/33010/
+92,2026-10-17,Blainville-Boisbriand,4,Rouyn-Noranda,5,Final OT,https://chl.ca/lhjmq/en/gamecentre/33041/
+94,2026-10-17,Val-d'Or,2,Moncton,1,Final,https://chl.ca/lhjmq/en/gamecentre/32913/
+93,2026-10-17,Shawinigan,6,Charlottetown,1,Final,https://chl.ca/lhjmq/en/gamecentre/32752/
+95,2026-10-18,Shawinigan,3,Halifax,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/32879/
+96,2026-10-18,Val-d'Or,3,Saint John,1,Final,https://chl.ca/lhjmq/en/gamecentre/33077/
+97,2026-10-18,Chicoutimi,4,Rimouski,3,Final,https://chl.ca/lhjmq/en/gamecentre/33011/
+98,2026-10-18,Sherbrooke,3,Baie-Comeau,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/32658/
+99,2026-10-18,Newfoundland,4,Drummondville,2,Final,https://chl.ca/lhjmq/en/gamecentre/32812/
+100,2026-10-18,Québec,8,Victoriaville,3,Final,https://chl.ca/lhjmq/en/gamecentre/33205/
+101,2026-10-22,Sherbrooke,2,Victoriaville,4,Final,https://chl.ca/lhjmq/en/gamecentre/33206/
+102,2026-10-23,Cape Breton,6,Halifax,3,Final,https://chl.ca/lhjmq/en/gamecentre/32880/
+104,2026-10-23,Baie-Comeau,2,Chicoutimi,4,Final,https://chl.ca/lhjmq/en/gamecentre/32786/
+106,2026-10-23,Québec,2,Rouyn-Noranda,0,Final,https://chl.ca/lhjmq/en/gamecentre/33042/
+105,2026-10-23,Saint John,3,Gatineau,7,Final,https://chl.ca/lhjmq/en/gamecentre/32850/
+103,2026-10-23,Rimouski,3,Blainville-Boisbriand,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/32690/
+107,2026-10-23,Moncton,3,Sherbrooke,2,Final,https://chl.ca/lhjmq/en/gamecentre/33140/
+110,2026-10-24,Rimouski,3,Shawinigan,2,Final OT,https://chl.ca/lhjmq/en/gamecentre/33103/
+109,2026-10-24,Moncton,1,Drummondville,3,Final,https://chl.ca/lhjmq/en/gamecentre/32813/
+111,2026-10-24,Québec,2,Val-d'Or,5,Final,https://chl.ca/lhjmq/en/gamecentre/33171/
+108,2026-10-24,Saint John,3,Blainville-Boisbriand,1,Final,https://chl.ca/lhjmq/en/gamecentre/32691/
+112,2026-10-24,Victoriaville,6,Newfoundland,1,Final,https://chl.ca/lhjmq/en/gamecentre/32946/
+113,2026-10-24,Charlottetown,3,Halifax,6,Final,https://chl.ca/lhjmq/en/gamecentre/32881/
+114,2026-10-25,Victoriaville,3,Newfoundland,2,Final SO,https://chl.ca/lhjmq/en/gamecentre/32947/
+115,2026-10-25,Charlottetown,2,Cape Breton,6,Final,https://chl.ca/lhjmq/en/gamecentre/32719/
+116,2026-10-25,Blainville-Boisbriand,2,Gatineau,0,Final,https://chl.ca/lhjmq/en/gamecentre/32851/
+117,2026-10-25,Québec,3,Val-d'Or,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/33172/
+118,2026-10-25,Chicoutimi,3,Baie-Comeau,5,Final,https://chl.ca/lhjmq/en/gamecentre/32659/
+120,2026-10-25,Moncton,1,Shawinigan,4,Final,https://chl.ca/lhjmq/en/gamecentre/33104/
+119,2026-10-25,Saint John,7,Drummondville,5,Final,https://chl.ca/lhjmq/en/gamecentre/32814/
+121,2026-10-29,Halifax,1,Gatineau,4,Final,https://chl.ca/lhjmq/en/gamecentre/32852/
+122,2026-10-30,Charlottetown,7,Newfoundland,5,Final,https://chl.ca/lhjmq/en/gamecentre/32948/
+123,2026-10-30,Cape Breton,4,Moncton,1,Final,https://chl.ca/lhjmq/en/gamecentre/32914/
+125,2026-10-30,Drummondville,2,Rimouski,3,Final,https://chl.ca/lhjmq/en/gamecentre/33012/
+127,2026-10-30,Shawinigan,2,Val-d'Or,5,Final,https://chl.ca/lhjmq/en/gamecentre/33173/
+124,2026-10-30,Gatineau,3,Blainville-Boisbriand,6,Final,https://chl.ca/lhjmq/en/gamecentre/32692/
+126,2026-10-30,Chicoutimi,2,Sherbrooke,1,Final,https://chl.ca/lhjmq/en/gamecentre/33141/
+131,2026-10-31,Charlottetown,0,Newfoundland,3,Final,https://chl.ca/lhjmq/en/gamecentre/32949/
+129,2026-10-31,Baie-Comeau,1,Québec,6,Final,https://chl.ca/lhjmq/en/gamecentre/32980/
+130,2026-10-31,Shawinigan,3,Rouyn-Noranda,9,Final,https://chl.ca/lhjmq/en/gamecentre/33043/
+128,2026-10-31,Chicoutimi,5,Blainville-Boisbriand,1,Final,https://chl.ca/lhjmq/en/gamecentre/32693/
+132,2026-10-31,Moncton,1,Saint John,3,Final,https://chl.ca/lhjmq/en/gamecentre/33078/
+133,2026-10-31,Halifax,3,Victoriaville,6,Final,https://chl.ca/lhjmq/en/gamecentre/33207/
+136,2026-11-01,Saint John,1,Cape Breton,5,Final,https://chl.ca/lhjmq/en/gamecentre/32720/
+134,2026-11-01,Val-d'Or,4,North Bay - OHL,2,Final,https://chl.ca/lhjmq/en/gamecentre/32972/
+135,2026-11-01,Rouyn-Noranda,4,Sudbury - OHL,3,Final,https://chl.ca/lhjmq/en/gamecentre/33166/
+137,2026-11-01,Baie-Comeau,5,Québec,2,Final,https://chl.ca/lhjmq/en/gamecentre/32981/
+138,2026-11-01,Halifax,5,Sherbrooke,3,Final,https://chl.ca/lhjmq/en/gamecentre/33142/
+139,2026-11-01,Gatineau,4,Drummondville,5,Final OT,https://chl.ca/lhjmq/en/gamecentre/32815/
+140,2026-11-01,Rimouski,5,Victoriaville,7,Final,https://chl.ca/lhjmq/en/gamecentre/33208/
+141,2026-11-05,Moncton,2,Newfoundland,3,Final SO,https://chl.ca/lhjmq/en/gamecentre/32950/
+143,2026-11-05,Gatineau,2,Rouyn-Noranda,1,Final OT,https://chl.ca/lhjmq/en/gamecentre/33044/
+142,2026-11-05,Rimouski,2,Drummondville,5,Final,https://chl.ca/lhjmq/en/gamecentre/32816/
+144,2026-11-06,Moncton,3,Newfoundland,2,Final SO,https://chl.ca/lhjmq/en/gamecentre/32951/
+145,2026-11-06,Cape Breton,1,Halifax,4,Final,https://chl.ca/lhjmq/en/gamecentre/32882/
+147,2026-11-06,Rimouski,2,Québec,4,Final,https://chl.ca/lhjmq/en/gamecentre/32982/
+146,2026-11-06,Blainville-Boisbriand,3,Chicoutimi,5,Final,https://chl.ca/lhjmq/en/gamecentre/32787/
+148,2026-11-06,Gatineau,2,Rouyn-Noranda,4,Final,https://chl.ca/lhjmq/en/gamecentre/33045/
+149,2026-11-06,Shawinigan,0,Sherbrooke,5,Final,https://chl.ca/lhjmq/en/gamecentre/33143/
+151,2026-11-07,Drummondville,4,Chicoutimi,2,Final,https://chl.ca/lhjmq/en/gamecentre/32788/
+150,2026-11-07,Blainville-Boisbriand,2,Baie-Comeau,0,Final,https://chl.ca/lhjmq/en/gamecentre/32660/
+152,2026-11-07,Victoriaville,7,Val-d'Or,4,Final,https://chl.ca/lhjmq/en/gamecentre/33174/
+154,2026-11-07,Saint John,6,Halifax,2,Final,https://chl.ca/lhjmq/en/gamecentre/32883/
+153,2026-11-07,Cape Breton,3,Charlottetown,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/32753/
+155,2026-11-08,Saint John,5,Charlottetown,1,Final,https://chl.ca/lhjmq/en/gamecentre/32754/
+156,2026-11-08,Cape Breton,1,Moncton,4,Final,https://chl.ca/lhjmq/en/gamecentre/32915/
+157,2026-11-08,Québec,3,Rimouski,2,Final OT,https://chl.ca/lhjmq/en/gamecentre/33013/
+158,2026-11-08,Gatineau,3,Val-d'Or,5,Final,https://chl.ca/lhjmq/en/gamecentre/33175/
+159,2026-11-08,Drummondville,8,Baie-Comeau,4,Final,https://chl.ca/lhjmq/en/gamecentre/32661/
+160,2026-11-08,Victoriaville,0,Rouyn-Noranda,1,Final,https://chl.ca/lhjmq/en/gamecentre/33046/
+161,2026-11-08,Sherbrooke,5,Shawinigan,4,Final,https://chl.ca/lhjmq/en/gamecentre/33105/
+162,2026-11-11,Québec,3,Moncton,1,Final,https://chl.ca/lhjmq/en/gamecentre/32916/
+163,2026-11-12,Québec,2,Saint John,6,Final,https://chl.ca/lhjmq/en/gamecentre/33079/
+165,2026-11-12,Drummondville,4,Shawinigan,1,Final,https://chl.ca/lhjmq/en/gamecentre/33106/
+164,2026-11-12,Baie-Comeau,1,Blainville-Boisbriand,0,Final SO,https://chl.ca/lhjmq/en/gamecentre/32694/
+168,2026-11-13,Saint John,4,Moncton,5,Final SO,https://chl.ca/lhjmq/en/gamecentre/32917/
+166,2026-11-13,Newfoundland,0,Cape Breton,4,Final,https://chl.ca/lhjmq/en/gamecentre/32721/
+167,2026-11-13,Rimouski,4,Charlottetown,5,Final SO,https://chl.ca/lhjmq/en/gamecentre/32755/
+169,2026-11-13,Shawinigan,3,Drummondville,6,Final,https://chl.ca/lhjmq/en/gamecentre/32817/
+170,2026-11-13,Rouyn-Noranda,2,Val-d'Or,1,Final SO,https://chl.ca/lhjmq/en/gamecentre/33176/
+171,2026-11-13,Baie-Comeau,3,Victoriaville,5,Final,https://chl.ca/lhjmq/en/gamecentre/33209/
+172,2026-11-14,Chicoutimi,3,Gatineau,2,Final,https://chl.ca/lhjmq/en/gamecentre/32853/
+173,2026-11-14,Sherbrooke,3,Val-d'Or,4,Final SO,https://chl.ca/lhjmq/en/gamecentre/33177/
+174,2026-11-14,Blainville-Boisbriand,4,Victoriaville,2,Final,https://chl.ca/lhjmq/en/gamecentre/33210/
+177,2026-11-14,Rimouski,2,Moncton,8,Final,https://chl.ca/lhjmq/en/gamecentre/32918/
+175,2026-11-14,Newfoundland,4,Cape Breton,2,Final,https://chl.ca/lhjmq/en/gamecentre/32722/
+176,2026-11-14,Québec,6,Halifax,2,Final,https://chl.ca/lhjmq/en/gamecentre/32884/
+179,2026-11-15,Newfoundland,2,Halifax,3,Final,https://chl.ca/lhjmq/en/gamecentre/32885/
+178,2026-11-15,Québec,3,Charlottetown,1,Final,https://chl.ca/lhjmq/en/gamecentre/32756/
+180,2026-11-15,Rimouski,2,Saint John,3,Final,https://chl.ca/lhjmq/en/gamecentre/33080/
+181,2026-11-15,Baie-Comeau,2,Blainville-Boisbriand,3,Final,https://chl.ca/lhjmq/en/gamecentre/32695/
+183,2026-11-15,Sherbrooke,6,Rouyn-Noranda,3,Final,https://chl.ca/lhjmq/en/gamecentre/33047/
+184,2026-11-15,Gatineau,4,Shawinigan,3,Final,https://chl.ca/lhjmq/en/gamecentre/33107/
+182,2026-11-15,Chicoutimi,3,Drummondville,2,Final,https://chl.ca/lhjmq/en/gamecentre/32818/
+185,2026-11-18,Cape Breton,8,Victoriaville,3,Final,https://chl.ca/lhjmq/en/gamecentre/33211/
+186,2026-11-19,Newfoundland,6,Charlottetown,4,Final,https://chl.ca/lhjmq/en/gamecentre/32757/
+187,2026-11-19,Rouyn-Noranda,0,Baie-Comeau,3,Final,https://chl.ca/lhjmq/en/gamecentre/32662/
+188,2026-11-19,Val-d'Or,0,Sherbrooke,1,Final,https://chl.ca/lhjmq/en/gamecentre/33144/
+190,2026-11-20,Saint John,6,Moncton,4,Final,https://chl.ca/lhjmq/en/gamecentre/32919/
+189,2026-11-20,Newfoundland,2,Charlottetown,3,Final,https://chl.ca/lhjmq/en/gamecentre/32758/
+195,2026-11-20,Cape Breton,1,Québec,3,Final,https://chl.ca/lhjmq/en/gamecentre/32983/
+191,2026-11-20,Rouyn-Noranda,4,Baie-Comeau,2,Final,https://chl.ca/lhjmq/en/gamecentre/32663/
+196,2026-11-20,Victoriaville,5,Rimouski,2,Final,https://chl.ca/lhjmq/en/gamecentre/33014/
+194,2026-11-20,Ottawa - OHL,3,Gatineau,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/32854/
+197,2026-11-20,Sherbrooke,3,Shawinigan,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/33108/
+192,2026-11-20,Halifax,6,Blainville-Boisbriand,0,Final,https://chl.ca/lhjmq/en/gamecentre/32696/
+198,2026-11-21,Moncton,1,Saint John,4,Final,https://chl.ca/lhjmq/en/gamecentre/33081/
+199,2026-11-21,Cape Breton,5,Chicoutimi,4,Final SO,https://chl.ca/lhjmq/en/gamecentre/32789/
+200,2026-11-21,Halifax,4,Shawinigan,1,Final,https://chl.ca/lhjmq/en/gamecentre/33109/
+201,2026-11-22,Blainville-Boisbriand,5,Kingston - OHL,3,Final,https://chl.ca/lhjmq/en/gamecentre/32907/
+202,2026-11-22,Newfoundland,7,Moncton,3,Final,https://chl.ca/lhjmq/en/gamecentre/32920/
+204,2026-11-22,Québec,1,Rimouski,0,Final,https://chl.ca/lhjmq/en/gamecentre/33015/
+203,2026-11-22,Gatineau,4,Ottawa - OHL,1,Final,https://chl.ca/lhjmq/en/gamecentre/32973/
+205,2026-11-22,Victoriaville,7,Sherbrooke,2,Final,https://chl.ca/lhjmq/en/gamecentre/33145/
+206,2026-11-22,Rouyn-Noranda,5,Chicoutimi,3,Final,https://chl.ca/lhjmq/en/gamecentre/32790/
+207,2026-11-22,Halifax,5,Drummondville,3,Final,https://chl.ca/lhjmq/en/gamecentre/32820/
+208,2026-11-25,Shawinigan,5,Drummondville,3,Final,https://chl.ca/lhjmq/en/gamecentre/32821/
+209,2026-11-25,Charlottetown,3,Sherbrooke,6,Final,https://chl.ca/lhjmq/en/gamecentre/33146/
+210,2026-11-26,Chicoutimi,5,Newfoundland,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/32952/
+211,2026-11-26,Blainville-Boisbriand,1,Cape Breton,5,Final,https://chl.ca/lhjmq/en/gamecentre/32723/
+212,2026-11-26,Charlottetown,3,Gatineau,0,Final,https://chl.ca/lhjmq/en/gamecentre/32855/
+213,2026-11-26,Saint John,2,Val-d'Or,4,Final,https://chl.ca/lhjmq/en/gamecentre/33178/
+214,2026-11-27,Chicoutimi,4,Newfoundland,2,Final,https://chl.ca/lhjmq/en/gamecentre/32953/
+215,2026-11-27,Blainville-Boisbriand,0,Cape Breton,3,Final,https://chl.ca/lhjmq/en/gamecentre/32724/
+216,2026-11-27,Moncton,1,Halifax,4,Final,https://chl.ca/lhjmq/en/gamecentre/32886/
+218,2026-11-27,Drummondville,5,Québec,6,Final,https://chl.ca/lhjmq/en/gamecentre/32984/
+219,2026-11-27,Sherbrooke,4,Rimouski,3,Final,https://chl.ca/lhjmq/en/gamecentre/33016/
+220,2026-11-27,Saint John,5,Rouyn-Noranda,2,Final,https://chl.ca/lhjmq/en/gamecentre/33048/
+217,2026-11-27,Victoriaville,1,Gatineau,2,Final,https://chl.ca/lhjmq/en/gamecentre/32856/
+221,2026-11-27,Baie-Comeau,3,Shawinigan,5,Final,https://chl.ca/lhjmq/en/gamecentre/33110/
+222,2026-11-28,Sherbrooke,4,Rimouski,0,Final,https://chl.ca/lhjmq/en/gamecentre/33017/
+223,2026-11-28,Baie-Comeau,2,Shawinigan,3,Final OT,https://chl.ca/lhjmq/en/gamecentre/33111/
+224,2026-11-28,Charlottetown,5,Val-d'Or,7,Final,https://chl.ca/lhjmq/en/gamecentre/33179/
+225,2026-11-29,Blainville-Boisbriand,1,Halifax,2,Final,https://chl.ca/lhjmq/en/gamecentre/32887/
+226,2026-11-29,Moncton,1,Cape Breton,4,Final,https://chl.ca/lhjmq/en/gamecentre/32725/
+228,2026-11-29,Chicoutimi,1,Québec,3,Final,https://chl.ca/lhjmq/en/gamecentre/32985/
+227,2026-11-29,Drummondville,3,Gatineau,7,Final,https://chl.ca/lhjmq/en/gamecentre/32857/
+229,2026-11-29,Charlottetown,5,Rouyn-Noranda,4,Final OT,https://chl.ca/lhjmq/en/gamecentre/33049/
+230,2026-11-29,Saint John,6,Victoriaville,3,Final,https://chl.ca/lhjmq/en/gamecentre/33212/
 231,2026-12-03,Sherbrooke,,Drummondville,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32822/
 233,2026-12-04,Baie-Comeau,,Moncton,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32921/
 232,2026-12-04,Gatineau,,Charlottetown,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32759/
@@ -250,6 +249,7 @@
 248,2026-12-06,Val-d'Or,,Blainville-Boisbriand,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32698/
 250,2026-12-06,Rouyn-Noranda,,Sherbrooke,,3:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33148/
 251,2026-12-06,Drummondville,,Shawinigan,,4:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/33112/
+193,2026-12-08,Val-d'Or,,Drummondville,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32819/
 253,2026-12-09,Newfoundland,,Saint John,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/33084/
 252,2026-12-10,Halifax,,Cape Breton,,7:00 pm AST,https://chl.ca/lhjmq/en/gamecentre/32726/
 254,2026-12-10,Québec,,Baie-Comeau,,7:00 pm EST,https://chl.ca/lhjmq/en/gamecentre/32664/
